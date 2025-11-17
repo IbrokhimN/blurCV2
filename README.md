@@ -42,7 +42,7 @@
 ## 🔹 Usage
 
 ```bash
-python3 fuzfacev2.py
+python3 blur.py
 ```
 
 * The application opens your webcam.
